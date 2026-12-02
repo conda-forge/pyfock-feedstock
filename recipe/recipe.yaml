@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.2.6
+  version: "0.2.7"
 
 package:
   name: pyfock
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyfock/pyfock-${{ version }}.tar.gz
-  sha256: 24fa3aeb38b9c2294e8f058fd537fbde0115c37b2830b087050ec79c9a67f4ff
+  sha256: b9698fd4321448654a97b5cdf3f3befa0a188d80285bc78fe444cf77081e5913
 
 build:
   number: 0
