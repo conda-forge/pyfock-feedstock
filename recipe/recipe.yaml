@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.7"
+  version: "0.2.8"
 
 package:
   name: pyfock
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyfock/pyfock-${{ version }}.tar.gz
-  sha256: b9698fd4321448654a97b5cdf3f3befa0a188d80285bc78fe444cf77081e5913
+  sha256: f70a1a976d9cd671e3a163a5705575369e4dd93c523e887303ba4455bff0bd35
 
 build:
   number: 0
@@ -33,8 +33,6 @@ requirements:
     - numgrid
     - psutil
     - scipy
-    - __unix
-
 tests:
   - python:
       imports:
