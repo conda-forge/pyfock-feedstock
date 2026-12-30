@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.8"
+  version: "0.3.1"
 
 package:
   name: pyfock
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyfock/pyfock-${{ version }}.tar.gz
-  sha256: f70a1a976d9cd671e3a163a5705575369e4dd93c523e887303ba4455bff0bd35
+  sha256: 707b78487cc590594650f1a91e9b2b68dd9f50c4b72f90a89620b4fd012e4f78
 
 build:
   number: 0
@@ -32,7 +32,6 @@ requirements:
     - threadpoolctl >=3.1.0
     - numgrid
     - psutil
-    - scipy
 tests:
   - python:
       imports:
